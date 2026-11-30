@@ -1,11 +1,16 @@
 {
   "name": "Degen Desk Index",
   "symbol": "DESK",
-  "description": "LP token of the Degen Desk Index basket on Coffer (Solana): TSLAx 25%, NVDAx 20%, CRCLx 20%, MSTRx 15%, COINx 10%, HOODx 10%.",
+  "description": "LP token of the Degen Desk Index basket on Coffer (Solana): SPCX 25%, ANT 25%, NVDA 20%, TTWO 15%, SKHY 10%, DJT 5% (Backpack tokenized stocks).",
   "image": "https://raw.githubusercontent.com/sepezho/test1/main/desk.png",
   "external_url": "https://app.coffer.so/",
   "properties": {
     "category": "image",
-    "files": [{ "uri": "https://raw.githubusercontent.com/sepezho/test1/main/desk.png", "type": "image/png" }]
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/sepezho/test1/main/desk.png",
+        "type": "image/png"
+      }
+    ]
   }
 }
