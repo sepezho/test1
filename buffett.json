@@ -1,0 +1,16 @@
+{
+  "name": "In Memory of Warren Buffett",
+  "symbol": "BUFFETT",
+  "description": "In memory of Warren Buffett. LP token for the BUFFETT pool on Coffer on Solana. The basket holds five equally weighted xStocks: Apple (AAPLx), Alphabet (GOOGLx), Microsoft (MSFTx), Coca-Cola (KOx) and McDonald's (MCDx).",
+  "image": "https://raw.githubusercontent.com/sepezho/test1/main/buffett.png",
+  "external_url": "https://app.coffer.so/",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/sepezho/test1/main/buffett.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
