@@ -1,0 +1,6 @@
+{
+  "name": "Exit Liquidity",
+  "symbol": "EXITLIQ",
+  "description": "Exit Liquidity: first to the party, last to the door. Trades only against DESK, the Degen Desk basket LP token.",
+  "image": "https://raw.githubusercontent.com/sepezho/test1/main/exitliq.png"
+}
