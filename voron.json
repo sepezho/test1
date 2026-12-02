@@ -1,0 +1,16 @@
+{
+  "name": "Ворон",
+  "symbol": "VORON",
+  "description": "VORON is the raven memecoin for the BUFFETT basket on Solana. Its launch pair on Meteora is VORON/BUFFETT.",
+  "image": "https://raw.githubusercontent.com/sepezho/test1/main/voron.png",
+  "external_url": "https://app.coffer.so/pool/9CfAWbbVjezJHQmNfVaAnLxDu5JoHpio6Lc3rmvXmsLq",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/sepezho/test1/main/voron.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
