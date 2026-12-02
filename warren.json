@@ -1,0 +1,16 @@
+{
+  "name": "Warren",
+  "symbol": "WARREN",
+  "description": "Warren (WARREN) is a memecoin for the BUFFETT basket on Solana. Its launch pair is WARREN/BUFFETT on Meteora.",
+  "image": "https://raw.githubusercontent.com/sepezho/test1/main/buffett.png",
+  "external_url": "https://app.coffer.so/pool/9CfAWbbVjezJHQmNfVaAnLxDu5JoHpio6Lc3rmvXmsLq",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/sepezho/test1/main/buffett.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
