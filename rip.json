@@ -1,0 +1,16 @@
+{
+  "name": "RIP",
+  "symbol": "RIP",
+  "description": "RIP is a memorial memecoin on Solana. The BUFFETT/RIP launch pair on Meteora uses the BUFFETT basket LP token as its quote asset.",
+  "image": "https://raw.githubusercontent.com/sepezho/test1/main/rip.png",
+  "external_url": "https://app.coffer.so/pool/9CfAWbbVjezJHQmNfVaAnLxDu5JoHpio6Lc3rmvXmsLq",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/sepezho/test1/main/rip.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
